@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fotografía de bodas. Explora el álbum y prepara una consulta sobre la cobertura de vuestro día.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f9f5ee">
+  <title>Lumbre Estudio · Fotografía de bodas</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="preload" href="cormorant-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="album.css">
+  <script defer src="album.js"></script>
+  <script defer src="consulta.js"></script>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="#inicio" aria-label="Lumbre Estudio, inicio"><span class="brand-mark" aria-hidden="true"></span><span>Lumbre<span class="brand-small">Estudio</span></span></a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="#portafolio">Portafolio</a>
+        <a href="#servicios">Servicios</a>
+      </nav>
+      <a class="button button-outline nav-cta" href="#disponibilidad">Consultar fecha</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="portada.webp" srcset="portada-760.webp 760w, portada.webp 1280w" sizes="(max-width: 760px) 100vw, 95vw" width="1280" height="853" fetchpriority="high" alt="">
+      <div class="hero-content">
+        <p class="eyebrow hero-label">Fotografía de bodas</p>
+        <h1 id="hero-title">Vuestro día,<br><em>tal como fue.</em></h1>
+        <p class="hero-copy">Las miradas antes del sí. Los abrazos después. Todo eso que querréis volver a sentir.</p>
+        <a class="button button-light" href="#disponibilidad">Consultar disponibilidad</a>
+      </div>
+    </section>
+
+    <section class="portfolio section-wrap" id="portafolio" aria-labelledby="portfolio-title">
+      <div class="album" data-album>
+        <div class="album-stage" id="album-escena">
+          <div class="album-world">
+            <div class="album-heading">
+              <p class="eyebrow">Portafolio</p>
+              <h2 id="portfolio-title">Un día<br> en <em>imágenes.</em></h2>
+            </div>
+            <a class="album-card" href="preparativos.webp" data-title="Preparativos" aria-label="Ampliar foto de los preparativos">
+              <img src="preparativos.webp" width="1120" height="746" loading="lazy" decoding="async" alt="Una novia se prepara junto a una ventana, con un espejo en la mano.">
+            </a>
+            <a class="album-card" href="reportaje.webp" data-title="Antes del sí" aria-label="Ampliar foto de la novia junto al balcón">
+              <img src="reportaje.webp" width="853" height="1280" loading="lazy" decoding="async" alt="Una novia junto a un balcón, iluminada entre dos cortinas.">
+            </a>
+            <a class="album-card" href="ceremonia.webp" data-title="Ceremonia" aria-label="Ampliar foto de la ceremonia">
+              <img src="ceremonia.webp" width="1120" height="746" loading="lazy" decoding="async" alt="Dos novios se dan la mano durante la ceremonia al aire libre, ante las montañas.">
+            </a>
+            <a class="album-card" href="retrato.webp" data-title="Retratos" aria-label="Ampliar retrato de los novios">
+              <img src="retrato.webp" width="1120" height="746" loading="lazy" decoding="async" alt="Los novios sonríen con la frente apoyada el uno en el otro, iluminados por el sol bajo.">
+            </a>
+            <a class="album-card" href="portada.webp" data-title="Al atardecer" aria-label="Ampliar foto de los novios al atardecer">
+              <img src="portada-760.webp" width="760" height="506" loading="lazy" decoding="async" alt="Los novios se dan la mano en el campo al atardecer.">
+            </a>
+            <a class="album-card" href="celebracion.webp" data-title="Celebración" aria-label="Ampliar foto de la celebración">
+              <img src="celebracion.webp" width="1120" height="746" loading="lazy" decoding="async" alt="La novia de espaldas ante sus invitados, bajo guirnaldas de luces durante la cena.">
+            </a>
+          </div>
+        </div>
+        <div class="album-toolbar" hidden>
+          <div class="view-options" role="group" aria-label="Vista del álbum">
+            <button type="button" class="view-toggle" data-view="orbit" aria-pressed="true" aria-controls="album-escena">Órbita 3D</button>
+            <button type="button" class="view-toggle" data-view="grid" aria-pressed="false" aria-controls="album-escena">Cuadrícula</button>
+          </div>
+          <p class="album-help" data-orbit-help>Arrastra para girar. Pulsa una foto para ampliarla.</p>
+        </div>
+        <div class="album-chapters" role="group" aria-label="Ampliar una fotografía" hidden></div>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="servicios" aria-labelledby="services-title">
+      <div class="services-photo">
+        <img src="reportaje.webp" width="853" height="1280" loading="lazy" decoding="async" alt="Una novia junto a un balcón, iluminada entre dos cortinas.">
+      </div>
+      <div class="services-body">
+        <p class="eyebrow">Servicios</p>
+        <h2 id="services-title">El reportaje de <em>vuestra boda.</em></h2>
+        <p>Elegid qué partes del día queréis guardar. La consulta nos ayuda a definir juntos la cobertura.</p>
+        <ul class="service-list">
+          <li><h3>Preparativos</h3><p>El vestido, los detalles y quienes os acompañan antes de la ceremonia.</p></li>
+          <li><h3>Ceremonia y retratos</h3><p>Los votos, el encuentro con los invitados y un rato para fotografiaros juntos.</p></li>
+          <li><h3>Celebración</h3><p>Los brindis, el baile y las reacciones que pasan entre una cosa y otra.</p></li>
+        </ul>
+        <a class="button button-outline" href="#disponibilidad">Consultar cobertura y fecha</a>
+      </div>
+    </section>
+
+    <section class="contact" id="disponibilidad" aria-labelledby="contact-title">
+      <div class="contact-inner section-wrap">
+        <div class="contact-intro">
+          <p class="eyebrow">Disponibilidad</p>
+          <h2 id="contact-title">Contadnos <em>vuestros planes.</em></h2>
+          <p>Con el lugar y la fecha aproximada basta para empezar a preparar la consulta.</p>
+        </div>
+
+        <div class="contact-card">
+          <form id="consulta" aria-describedby="consulta-note">
+            <fieldset id="consulta-fields" disabled>
+              <legend class="sr-only">Datos de la boda</legend>
+              <div class="form-grid">
+                <label for="nombres">Vuestros nombres
+                  <input type="text" id="nombres" name="nombres" required maxlength="100" placeholder="Nombres">
+                </label>
+                <label for="fecha">Fecha prevista <span>(opcional)</span>
+                  <input type="date" id="fecha" name="fecha">
+                </label>
+                <label for="lugar">Lugar o municipio
+                  <input type="text" id="lugar" name="lugar" required maxlength="130" placeholder="Lugar, municipio o por decidir">
+                </label>
+                <label for="cobertura">Cobertura que os interesa
+                  <select id="cobertura" name="cobertura">
+                    <option>Por decidir</option>
+                    <option>Preparativos</option>
+                    <option>Ceremonia y retratos</option>
+                    <option>Celebración</option>
+                    <option>Todo el día</option>
+                  </select>
+                </label>
+                <label class="form-wide" for="notas">¿Algo más que queráis contar? <span>(opcional)</span>
+                  <textarea id="notas" name="notas" rows="3" maxlength="700" placeholder="Por ejemplo, una fecha alternativa o un momento que os gustaría fotografiar."></textarea>
+                </label>
+              </div>
+              <p class="contact-note" id="consulta-note">El canal de contacto está pendiente de conectar. Podéis preparar y copiar la consulta desde aquí.</p>
+              <button class="button button-solid" type="submit">Preparar consulta</button>
+            </fieldset>
+            <noscript><p>Activa JavaScript para preparar la consulta en tu dispositivo.</p></noscript>
+          </form>
+          <section class="query-result" id="consulta-resultado" aria-labelledby="resultado-titulo" hidden>
+            <h3 id="resultado-titulo" tabindex="-1">Consulta preparada</h3>
+            <p>El texto queda en este navegador. La consulta aún está por enviar.</p>
+            <label for="consulta-texto">Vuestra consulta</label>
+            <textarea id="consulta-texto" rows="8" readonly></textarea>
+            <div class="query-actions">
+              <button class="button button-solid" id="consulta-copiar" type="button">Copiar consulta</button>
+              <button class="button button-outline" id="consulta-editar" type="button">Editar datos</button>
+            </div>
+            <p class="copy-status" id="consulta-estado" role="status"></p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand" href="#inicio" aria-label="Lumbre Estudio, volver al inicio"><span class="brand-mark" aria-hidden="true"></span><span>Lumbre<span class="brand-small">Estudio</span></span></a>
+      <a class="footer-link" href="#portafolio">Ver el portafolio</a>
+    </div>
+  </footer>
+
+  <dialog class="photo-viewer" aria-labelledby="photo-title">
+    <div class="viewer-toolbar">
+      <h2 id="photo-title"></h2>
+      <button class="button button-outline viewer-close" type="button" data-viewer-close autofocus>Cerrar</button>
+    </div>
+    <div class="viewer-image"><img alt=""></div>
+    <div class="viewer-nav">
+      <button class="button button-outline" type="button" data-viewer-step="-1">Anterior</button>
+      <span class="viewer-count" aria-live="polite"></span>
+      <button class="button button-outline" type="button" data-viewer-step="1">Siguiente</button>
+    </div>
+  </dialog>
+</body>
+</html>
